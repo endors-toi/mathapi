@@ -1,0 +1,7 @@
+services:
+  mathapi:
+    build: .
+    image: mathapi:latest
+    container_name: mathapi
+    ports:
+      - "3000:3000"
